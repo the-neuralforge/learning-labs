@@ -1,10 +1,6 @@
 # Learning Labs — QA Automation, Applied & Agentic AI Engineering
 
-![Python 3.12+](https://shields.io)
-![FastAPI](https://shields.io)
-![Playwright](https://shields.io)
-![Agentic AI](https://shields.io)
-![AI Evals](https://shields.io)
+
 
 **Production-focused engineering workspace for building, testing, evaluating, and shipping reliable software and Agentic AI systems.**
 
